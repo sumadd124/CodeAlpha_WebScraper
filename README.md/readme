@@ -1,0 +1,27 @@
+# CodeAlpha Web Scraper Project
+
+## 📌 Task
+Web scraping project that collects book data, cleans it, analyzes it, and generates insights.
+
+## 🛠 Tools Used
+- Python
+- BeautifulSoup
+- Pandas
+- Matplotlib
+
+## 📁 Features
+- Web scraping from books.toscrape.com
+- Data cleaning (price formatting, encoding fixes)
+- Data analysis (average, min, max)
+- Data visualization (graphs)
+- Report generation
+
+## 🚀 How to Run
+
+Run files in order:
+
+1. scraper.py
+2. cleaner.py
+3. analysis.py
+4. visualize.py
+5. report.py

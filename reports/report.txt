@@ -1,0 +1,11 @@
+
+DATA ANALYSIS REPORT
+---------------------
+
+Total Books: 20
+Average Price: 38.05
+Minimum Price: 13.99
+Maximum Price: 57.25
+
+Most Common Rating:
+One

@@ -1,0 +1,18 @@
+CodeAlpha_WebScraper/
+│
+├── src/
+│   ├── scraper.py
+│   ├── cleaner.py
+│   ├── analysis.py
+│   ├── visualize.py
+│   └── report.py
+│
+├── data/
+│   ├── raw/
+│   └── processed/
+│
+├── reports/
+│   └── report.txt
+│
+├── requirements.txt
+└── README.md
